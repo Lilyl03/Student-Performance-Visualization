@@ -1,0 +1,16 @@
+name: student_perf_env
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - jupyter=1.0.0
+  - matplotlib=3.8.0
+  - pandas=2.2.0
+  - seaborn=0.13.0
+  - numpy=1.26.0
+  - missingno=0.5.2
+  - pip
+  - pip:
+      - kagglehub==1.0.0
