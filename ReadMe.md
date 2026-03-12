@@ -45,8 +45,7 @@ The project depends on the following packages:
 student-performance-project/  
 │  
 ├── notebooks/  
-│   └── student_performance.ipynb   # main analysis notebook  
-│  
+│   └── student_performance.ipynb   # main analysis notebook    
 ├── requirements/  
 │   └── requirements.txt            # dependencies  
 └── .gitignore                      
